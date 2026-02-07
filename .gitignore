@@ -1,0 +1,30 @@
+# Unreal Engine defaults
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Script/
+
+# Visual Studio / IDE files
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.vc.opendb
+
+# Python / Tech Art tools
+__pycache__/
+*.pyc
+
+# OS generated junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------------------------------
+# IGNORED CONTENT FOLDERS
+# ---------------------------------
+Content/StarterContent/
