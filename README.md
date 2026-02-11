@@ -41,6 +41,25 @@ A collection of Unreal Engine 5 tools designed to accelerate level design workfl
 
 ---
 
+## 🔌 Spline Cable Generator
+A procedural placement tool designed to accelerate level dressing by automatically generating hanging wires, ropes, and hoses.
+
+![Spline Cable Preview](https://i.ibb.co/HpLM2MVX/Spline-Cable-Generator.png)
+
+### Key Features
+* **Real-Time Deformation:** Meshes automatically stretch and curve to follow the spline path in the viewport.
+* **Tangent Support:** Handles local tangent data to create smooth, organic curves or sharp bends.
+* **Looping Logic:** Dynamically adds mesh segments between every spline point (`Start` to `End`), ensuring consistent density regardless of path length.
+* **Local Space Correction:** Fully supports actor transformation, allowing the cable system to be moved, rotated, or scaled without mesh detachment.
+
+### How to Use
+1.  Drag `BP_SplineCable` into the level.
+2.  Select a **Spline Point** (white square).
+3.  Hold **`Alt`** and drag the widget to extend the cable.
+4.  Rotate spline points to adjust the "slack" or curve intensity.
+
+---
+
 ## 🚀 Installation
 
 1.  Clone this repository into your project's `Content` folder (or merge manually).
