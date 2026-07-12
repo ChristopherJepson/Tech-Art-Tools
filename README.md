@@ -1,5 +1,11 @@
 # Tech-Art-Tools
-A collection of Unreal Engine 5 tools designed to accelerate level design workflows and automate repetitive tasks.
+A collection of Unreal Engine 5 editor utility tools designed to eliminate 
+repetitive manual workflows through automation — applying the same 
+pipeline-first thinking to in-editor content pipelines that CI/CD automation 
+applies to build pipelines.
+
+**Engine Version:** Unreal Engine 5.0+  
+**Dependencies:** Editor Scripting Utilities Plugin
 
 **Engine Version:** Unreal Engine 5.0+
 **Dependencies:** Editor Scripting Utilities Plugin
@@ -67,11 +73,13 @@ A procedural placement tool designed to accelerate level dressing by automatical
     * *Edit > Plugins > Search "Editor Scripting Utilities" > Enable > Restart Editor.*
 
 ## 🔮 Roadmap / Upcoming Tools
-* [ ] **Spline Cable Generator:** For placing hanging wires/ropes.
+* [x] **Spline Cable Generator:** Implemented — see above.
 * [ ] **Prefab Scatter Tool:** For randomizing debris placement.
 * [ ] **Auto-Material Assign:** Batch material processing.
 
 ## 👨‍💻 Author
-**Christopher Jepson**<br>
-*Technical Artist & Software Engineer*
-[Connect on LinkedIn](https://www.linkedin.com/in/christopher-jepson-310a84308)
+**Christopher Jepson**  
+*Pipeline Engineer*  
+[LinkedIn](https://www.linkedin.com/in/christopher-jepson-310a84308) | 
+[Email](mailto:christopher.j.jepson@gmail.com) | 
+[GitHub](https://github.com/ChristopherJepson)
