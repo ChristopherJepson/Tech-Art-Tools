@@ -79,7 +79,7 @@ A procedural placement tool designed to accelerate level dressing by automatical
 
 ## 👨‍💻 Author
 **Christopher Jepson**  
-*Pipeline Engineer*  
+*Build & Tools Engineer*  
 [LinkedIn](https://www.linkedin.com/in/christopher-jepson-310a84308) | 
 [Email](mailto:christopher.j.jepson@gmail.com) | 
 [GitHub](https://github.com/ChristopherJepson)
